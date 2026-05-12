@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# 数据文件（太大，不上传）
+data/*.csv
+*.csv
+
+# 模型文件（可选，太大）
+*.pkl
